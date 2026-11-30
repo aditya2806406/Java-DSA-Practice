@@ -16,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0463-island-perimeter) |
 ## Union-Find
@@ -61,4 +63,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
+## Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
