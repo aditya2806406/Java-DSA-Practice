@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0566-reshape-the-matrix](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [1260-shift-2d-grid](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0009-palindrome-number) |
+| [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 ## Two Pointers
 |  |
@@ -81,9 +83,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
