@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Graph Theory
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
+| [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
 | ------- |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
