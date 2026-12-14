@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1260-shift-2d-grid](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Graph Theory
 |  |
@@ -91,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -99,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
+## Prefix Sum
+|  |
+| ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
