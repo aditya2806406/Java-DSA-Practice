@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
+| [1922-count-good-numbers](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1922-count-good-numbers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -113,4 +114,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
+| [1922-count-good-numbers](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1922-count-good-numbers) |
 <!---LeetCode Topics End-->
