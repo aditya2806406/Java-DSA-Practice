@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
@@ -78,11 +80,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
 ## String
