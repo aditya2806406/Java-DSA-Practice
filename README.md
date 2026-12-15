@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 ## Two Pointers
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 ## Sorting
 |  |
 | ------- |
@@ -107,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
