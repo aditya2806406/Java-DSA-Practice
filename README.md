@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [4102-count-valid-substrings-i](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/4102-count-valid-substrings-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -126,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 | [1922-count-good-numbers](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1922-count-good-numbers) |
+## Enumeration
+|  |
+| ------- |
+| [4102-count-valid-substrings-i](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/4102-count-valid-substrings-i) |
 <!---LeetCode Topics End-->
