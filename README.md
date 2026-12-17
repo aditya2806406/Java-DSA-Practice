@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0463-island-perimeter) |
+| [0503-next-greater-element-ii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0566-reshape-the-matrix](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0930-binary-subarrays-with-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
@@ -131,4 +132,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [4102-count-valid-substrings-i](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/4102-count-valid-substrings-i) |
+## Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0503-next-greater-element-ii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
