@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
+| [1046-last-stone-weight](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1046-last-stone-weight) |
 | [1248-count-number-of-nice-subarrays](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1260-shift-2d-grid](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1260-shift-2d-grid) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
