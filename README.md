@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0231-power-of-two) |
 | [1922-count-good-numbers](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1922-count-good-numbers) |
 ## Enumeration
@@ -183,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
