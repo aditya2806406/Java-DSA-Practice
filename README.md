@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0027-remove-element) |
 | [0073-set-matrix-zeroes](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0074-search-a-2d-matrix) |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0463-island-perimeter](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0463-island-perimeter) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 | [0930-binary-subarrays-with-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0997-find-the-town-judge](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0997-find-the-town-judge) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0242-valid-anagram) |
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
@@ -190,4 +194,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0061-rotate-list) |
 | [0203-remove-linked-list-elements](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0203-remove-linked-list-elements) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
