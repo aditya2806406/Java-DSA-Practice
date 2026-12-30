@@ -98,12 +98,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 ## String
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/1046-last-stone-weight) |
 ## Quickselect
@@ -202,4 +205,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
