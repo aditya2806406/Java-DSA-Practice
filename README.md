@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Hash Table
 |  |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0203-remove-linked-list-elements](https://github.com/aditya2806406/Java-DSA-Practice/tree/master/0203-remove-linked-list-elements) |
 ## Counting
 |  |
